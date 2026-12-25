@@ -1,6 +1,7 @@
 # CausalSynthCert — Pure-Init Lean 4.37.0 Certification & Cross-Fitted DiD-SC Engine (`arXiv:2503.11375`)
 > Formal 5-pillar doubly robust DiD-SC certification (Laws CS-1..CS-10) for Sun, Xie & Zhang (arXiv:2503.11375), consuming verbatim ConstellationCore v1.5.0 (RatQ, LinAlg, WireJson; 26 refs) with pure-Python `fractions.Fraction` 1:1 parity, cross-fitted local-linear Eqs. (6, 9-13), 4-class red-team suite, and read-only Channel-1 audit.
 > Author: Jordan D. Endres (Independent Researcher, Madison, WI, ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon (XHigh). Independent research; not affiliated with Sun, Xie, Zhang, UCSD, Peking University, Google/DeepMind/Alphabet, or Springer Nature.
+> Zenodo Archival DOI (`v1.0.0`): https://doi.org/10.5281/zenodo.25635942 | Concept DOI: https://doi.org/10.5281/zenodo.25635941 | GitHub: https://github.com/inSeas0n/causalsynthcert-frontier
 
 ## Verified Metrics (0 B GPU)
 - Lean 4.37.0 (`lake_dir = "lean"`): 15 positive modules (14 project + 1 vendored `ConstellationCoreSingle.lean` v1.5.0; 53/53 Lake jobs, 0 Mathlib, 0 sorry, 0 native_decide)
