@@ -1,0 +1,48 @@
+{
+  "schema_version": "causalsynthcert.exact_oracle_parity.v1",
+  "ok": true,
+  "verdict": "PASS_EXACT_PARITY",
+  "golden_vectors_sha256": "4fe0cff4d4a74d0427372bd4c38f31a1b699a595422bf79726e356b0d1dc0586",
+  "total_vectors": 132,
+  "matched_vectors": 132,
+  "scalar_comparisons": 738,
+  "agreement_rate": 1.0,
+  "pearson_r": 1.0,
+  "max_abs_drift": 0.0,
+  "by_pillar": {
+    "P1_dr_id_bias": {
+      "total": 28,
+      "matched": 28
+    },
+    "P2_neyman_asymmetry": {
+      "total": 24,
+      "matched": 24
+    },
+    "P3_gram_1d": {
+      "total": 9,
+      "matched": 9
+    },
+    "P3_gram_2x2": {
+      "total": 9,
+      "matched": 9
+    },
+    "P3_sdid_reduction": {
+      "total": 10,
+      "matched": 10
+    },
+    "P4_rcs_phi": {
+      "total": 12,
+      "matched": 12
+    },
+    "P4_staggered_trap": {
+      "total": 14,
+      "matched": 14
+    },
+    "P5_bootstrap_diag": {
+      "total": 26,
+      "matched": 26
+    }
+  },
+  "errors": [],
+  "gpu_vram_mib": 0
+}

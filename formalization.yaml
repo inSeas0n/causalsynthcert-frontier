@@ -1,0 +1,206 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "CausalSynthCert: Pure-Init Lean 4.37.0 Certification & Cross-Fitted Semiparametric Engine for Doubly Robust DiD-SC (arXiv:2503.11375)"
+  description: >-
+    Pure Init-only Lean 4 (v4.37.0, 0 Mathlib, 0 sorry, 0 native_decide) formal certification,
+    pure-Python cross-fitted local-polynomial semiparametric engine (Eqs. 6, 9-13), 4-class Monte
+    Carlo red-team suite, and strictly read-only Channel-1 causal audit grounded in Yixiao Sun,
+    Haitian Xie, and Yuhang Zhang (arXiv:2503.11375), "Difference-in-Differences Meets Synthetic
+    Control: Doubly Robust Identification and Estimation". Consumes verbatim vendored
+    `ConstellationCore v1.5.0` across 3 pillars (`RatQ`, `LinAlg`, `WireJson`; 26 canon refs, 0
+    duplicates) to certify a five-pillar algebraic tower covering Laws CS-1..CS-10 (Theorems 1-4,
+    Corollaries 5 & 9, Eqs. 4-5, 7, 10-11, Assumption BW, and the Calonico/conditioning fail-closed
+    diagnostic gate). Across 15 positive Pure-Init Lean modules under `lean/` (`lake_dir = "lean"`,
+    14 project-owned + 1 verbatim vendored `ConstellationCoreSingle.lean`, 53/53 Lake jobs), proves
+    122 audited project-owned public theorems (57 domain theorems across 5 pillars + Compositional
+    and 65 `RatQBridge` algebra theorems; 15 zero-axiom `[]`, 107 `[propext]`, 0 `Classical.choice`,
+    0 `Quot.sound`) plus 4 private helpers and 305 vendored canon theorems (431 theorems total),
+    restates 26 anonymous headline examples with 57 `#guard_msgs` axiom pins (`12 []`, `45 [propext]`)
+    in `lean/Challenge.lean`, refutes 14/14 lowercase failing negative controls (`lean/neg/neg_01..14`),
+    verifies 132/132 Lean-emitted exact rational golden vectors (`738` scalar comparisons) bit-for-bit
+    against pure-Python `fractions.Fraction` (`agreement_rate = 1.0`, `pearson_r = 1.0`,
+    `max_abs_drift = 0.0`, `PASS_EXACT_PARITY`), passes 4/4 Monte Carlo red-team stress classes,
+    enforces an Anti-Goodhart Dual-TCB Tier-1 boundary of 0.6316% (41 / 6,491 project-owned LOC;
+    transitive CoreSpec+Types import closure 147 / 6,491 = 2.2647% <= 5.00%, excluding 4,109 LOC
+    vendored canon; 10,600 full-repo LOC, full-repo ratio 0.3868%, 0-LOC delta
+    vs. `rc trust-audit boundary`), and executes strictly read-only Channel-1 audits (`?mode=ro`, 0
+    writes to config or live DBs). Independently replayed across 5/5 Lean 4 kernels (`con-leche`,
+    `con-ron`, `lean-kernel-challenge`, `leanchecker-paranoid`, `nanoda_bin`).
+  authors:
+    - "Jordan D. Endres"
+  responsible_maintainers:
+    - "Jordan D. Endres"
+  license: "MIT AND CC0-1.0 AND CC-BY-4.0"
+
+classification:
+  arxiv:
+    - "econ.EM"
+    - "stat.ME"
+    - "cs.LO"
+    - "math.ST"
+  msc2020:
+    - "62G05"
+    - "62D20"
+    - "68V15"
+    - "91B84"
+
+sources:
+  - title: "Difference-in-Differences Meets Synthetic Control: Doubly Robust Identification and Estimation"
+    authors:
+      - "Yixiao Sun"
+      - "Haitian Xie"
+      - "Yuhang Zhang"
+    id: "https://arxiv.org/abs/2503.11375"
+    type: "preprint"
+    location: "Theorems 1-4, Corollaries 5 & 9, Sections 2-5 & 7, Eqs. (1)-(17), Assumption BW"
+    relationship: "formalizes"
+    license: "arXiv"
+    author_endorsement: "none"
+    note: "Primary econometric reference formalized in Pure-Init Lean 4.37.0 (122 audited project-owned public theorems across 5 pillars + Compositional + RatQBridge) and verified 1:1 against 132 exact rational golden vectors."
+  - title: "ConstellationCore v1.5.0: Shared Pure-Init Lean 4 Verification Canon (RatQ, LinAlg, WireJson)"
+    authors:
+      - "Jordan D. Endres"
+    id: "https://doi.org/10.5281/zenodo.25448872"
+    type: "software"
+    location: "dist/ConstellationCoreSingle.lean (vendored verbatim at lean/Vendor/ConstellationCoreSingle.lean)"
+    relationship: "builds-on"
+    license: "MIT"
+    author_endorsement: "none"
+    note: "Verbatim unmodified shared canon (225,993 B, 5,019 raw lines / 4,109 stripped code LOC, 254 public + 51 private canon theorems, commit a48bb7a7f45f06b4008528ef8910ff870c16e7d2, SHA-256 81612c0a66d0f6a78d5bf24e82d7f6deb6fae7819a8c57b4f40f1d01357256fc), excluded from the project-owned Tier-1 TCB denominator."
+
+related_formalizations:
+  - id: "https://doi.org/10.5281/zenodo.25448872"
+    relationship: "builds-on"
+    note: >-
+      Consumes ConstellationCore v1.5.0 across 3 pillars (RatQ, LinAlg, WireJson; 26 canon refs)
+      for division-free ordered rational proofs, integer Cauchy-Schwarz Gram nonnegativity, and
+      deterministic LF-safe golden-vector JSON emission.
+  - id: "https://github.com/pmhayden/passive-quantum-memory"
+    relationship: "other"
+    note: >-
+      Structural alignment with the Palomar minimal-import Challenge.lean, formalization.yaml
+      (v0.4), and comparator.json multi-kernel replay convention.
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Gemini 4 Neon (XHigh)"
+      framework: "Antigravity"
+      tool_setup: >-
+        Pure-Init Lean 4.37.0 Lake build (`lake_dir = "lean"`), `#guard_msgs` exact axiom pinning,
+        14/14 lowercase failing negative controls (`lean/neg/neg_*.lean`), executable Lean-to-Python
+        exact `fractions.Fraction` golden-vector parity (132 vectors, 738 scalar comparisons),
+        pure-Python cross-fitted local-linear DiD-SC engine (Eqs. 6, 9-13) with 4-class Monte Carlo
+        red-team suite, strictly read-only Channel-1 Connectome audit (`?mode=ro`, 0 host mutations),
+        and `agy-verify` 5-kernel paranoid replay
+      cost:
+        hardware: "CPU-only Lean 4.37.0 + Python 3 verification (0 B GPU)"
+  notes: >-
+    Research direction, specification architecture, and verification gates were directed and
+    reviewed by Jordan D. Endres (ORCID 0009-0007-1081-324X) with AI assistance from Gemini 4 Neon
+    (XHigh); all Lean 4.37.0 proofs, negative controls, exact rational oracle parity checks,
+    4-class red-team simulations, and 5-kernel replays (`con-leche`, `con-ron`,
+    `lean-kernel-challenge`, `leanchecker-paranoid`, `nanoda_bin`) were independently
+    machine-checked. Independent personal research by Jordan D. Endres; not affiliated with,
+    endorsed by, or sponsored by Yixiao Sun, Haitian Xie, Yuhang Zhang, UCSD, Peking University,
+    Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio.
+
+status:
+  scope: >-
+    Covers 15 positive Pure-Init Lean 4.37.0 modules under `lean/` (`lake_dir = "lean"`: 14
+    project-owned modules + 1 verbatim vendored `ConstellationCoreSingle.lean`; 53/53 Lake jobs,
+    0 `sorry`, 0 Mathlib), 14 lowercase failing negative controls (`lean/neg/neg_01..14.lean`),
+    132 Lean-emitted exact rational golden vectors (`738` scalar comparisons, `r = 1.0`), pure-Python
+    `python/{did_sc_engine,verify_parity,redteam_suite,channel1_connectome_audit}.py`, and 14
+    pytest verification & red-team tests. `lean/VerifyAxioms.lean` audits all 122 project-owned
+    public theorems (57 domain theorems across the 5 pillars + Compositional and 65 `RatQBridge`
+    algebra theorems; 15 `[]`, 107 `[propext]`, 0 `Classical.choice`, 0 `Quot.sound`; plus 4 private
+    helpers and 305 vendored canon = 431 total). `lean/Challenge.lean` restates 26 anonymous
+    headline examples and axiom-pins all 57 domain theorems (12 `[]`, 45 `[propext]`, 0
+    `Classical.choice`, 0 `Quot.sound`, 0 `sorryAx`, 0 `native_decide`).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+  lean_toolchain: "leanprover/lean4:v4.37.0"
+  challenge_file: "lean/Challenge.lean"
+  verification_command: "python scripts/verify_all.py --strict"
+  main_results:
+    - declaration: "CausalSynthCert.DoublyRobustID.cs1_pt_true_outcome_dr"
+      file: "lean/CausalSynthCert/DoublyRobustID.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.DoublyRobustID.cs2_pt_true_propensity_dr"
+      file: "lean/CausalSynthCert/DoublyRobustID.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.DoublyRobustID.cs3_sc_dr"
+      file: "lean/CausalSynthCert/DoublyRobustID.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.DoublyRobustID.cs4_exact_bias_decomposition"
+      file: "lean/CausalSynthCert/DoublyRobustID.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.DoublyRobustID.cs4_non_nested_pt_without_sc"
+      file: "lean/CausalSynthCert/DoublyRobustID.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.DoublyRobustID.cs4_non_nested_sc_without_pt"
+      file: "lean/CausalSynthCert/DoublyRobustID.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.NeymanAsymmetry.cs5_pt_three_way_neyman_orthogonality"
+      file: "lean/CausalSynthCert/NeymanAsymmetry.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.NeymanAsymmetry.cs5_simultaneous_rm_exact_expansion"
+      file: "lean/CausalSynthCert/NeymanAsymmetry.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.NeymanAsymmetry.cs5_eq7_weighted_if_variance_two_donors"
+      file: "lean/CausalSynthCert/NeymanAsymmetry.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.NeymanAsymmetry.cs6_two_donor_sc_asymmetry"
+      file: "lean/CausalSynthCert/NeymanAsymmetry.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.NeymanAsymmetry.cs6_sc_breaks_neyman_orthogonality_when_vdelta_differs"
+      file: "lean/CausalSynthCert/NeymanAsymmetry.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.GramAndSDiD.cs7_gram_1d_exact_recovery"
+      file: "lean/CausalSynthCert/GramAndSDiD.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.GramAndSDiD.cs7_gram_2x2_exact_recovery"
+      file: "lean/CausalSynthCert/GramAndSDiD.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.GramAndSDiD.cs7_gram_det_nonneg_int"
+      file: "lean/CausalSynthCert/GramAndSDiD.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.GramAndSDiD.cs8_sdid_reduces_to_did_sc"
+      file: "lean/CausalSynthCert/GramAndSDiD.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.RCSAndStaggered.cs9_rcs_sc_dr"
+      file: "lean/CausalSynthCert/RCSAndStaggered.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.RCSAndStaggered.cs9_staggered_forbidden_donor_exact_bias"
+      file: "lean/CausalSynthCert/RCSAndStaggered.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.RCSAndStaggered.cs9_staggered_fixed_donor_dr"
+      file: "lean/CausalSynthCert/RCSAndStaggered.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.RCSAndStaggered.cs9_forbidden_donor_sign_flip_witness"
+      file: "lean/CausalSynthCert/RCSAndStaggered.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.MultiplierBootstrap.cs10_assump_bw_variance_invariance"
+      file: "lean/CausalSynthCert/MultiplierBootstrap.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.MultiplierBootstrap.cs10_non_unit_multiplier_distorts_variance"
+      file: "lean/CausalSynthCert/MultiplierBootstrap.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.MultiplierBootstrap.cs10_sc_fixed_nuisance_strict_shortfall"
+      file: "lean/CausalSynthCert/MultiplierBootstrap.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.Compositional.diagnosticGate_iff_spec"
+      file: "lean/CausalSynthCert/Compositional.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.Compositional.causalsynthcert_five_pillar_crown"
+      file: "lean/CausalSynthCert/Compositional.lean"
+      sorry_count: 0
+    - declaration: "CausalSynthCert.Compositional.causalsynthcert_wire_json_lf_hygiene"
+      file: "lean/CausalSynthCert/Compositional.lean"
+      sorry_count: 0

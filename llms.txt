@@ -1,0 +1,18 @@
+# CausalSynthCert — Pure-Init Lean 4.37.0 Certification & Cross-Fitted DiD-SC Engine (`arXiv:2503.11375`)
+> Formal 5-pillar doubly robust DiD-SC certification (Laws CS-1..CS-10) for Sun, Xie & Zhang (arXiv:2503.11375), consuming verbatim ConstellationCore v1.5.0 (RatQ, LinAlg, WireJson; 26 refs) with pure-Python `fractions.Fraction` 1:1 parity, cross-fitted local-linear Eqs. (6, 9-13), 4-class red-team suite, and read-only Channel-1 audit.
+> Author: Jordan D. Endres (Independent Researcher, Madison, WI, ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon (XHigh). Independent research; not affiliated with Sun, Xie, Zhang, UCSD, Peking University, Google/DeepMind/Alphabet, or Springer Nature.
+
+## Verified Metrics (0 B GPU)
+- Lean 4.37.0 (`lake_dir = "lean"`): 15 positive modules (14 project + 1 vendored `ConstellationCoreSingle.lean` v1.5.0; 53/53 Lake jobs, 0 Mathlib, 0 sorry, 0 native_decide)
+- Theorems: 122 project public (57 domain + 65 `RatQBridge`; 15 `[]`, 107 `[propext]`, 0 Classical.choice, 0 Quot.sound) + 4 private + 305 canon = 431 total
+- Palomar `lean/Challenge.lean`: 26 `example`s, 57 `#guard_msgs` pins (12 `[]`, 45 `[propext]`); 5/5 kernels `KERNEL_PARANOID`
+- Exact Python parity: 132/132 golden vectors (738 `Fraction` checks, `r = 1.0`, `max_abs_drift = 0.0`, `PASS_EXACT_PARITY`)
+- Engine & Red-Team: stdlib-only L-fold local-linear Eqs. (6, 9-13) + `Exp(1)` multiplier bootstrap + `kappa(M)` & `n_loc >= 21` gate + 4/4 stress classes + read-only Channel-1 audit (`?mode=ro`, 0 host writes)
+- Dual TCB (24 files, 0-LOC delta vs `rc`): Tier-1 41 LOC (`0.6316%`, transitive `CoreSpec+Types` 147 LOC / `2.2647% <= 5.00%` of 6,491 project LOC) + Vendor 4,109 excluded = 10,600 full (`0.3868%`)
+- Controls: 14/14 lowercase `lean/neg/neg_01..14.lean` rejections (`rc = 1`); 6/6 `trust_audit` self-tests; 14/14 pytest; 0 `ruff`/`ty` diagnostics
+
+## Key Files
+- `lean/Challenge.lean`, `lean/CausalSynthCert/Spec/CoreSpec.lean`: 57 Palomar pins & 41-LOC Tier-1 spec
+- `python/{did_sc_engine,verify_parity,redteam_suite,channel1_connectome_audit}.py`: Engine, parity, red-team, audit
+- `docs/REPORT.md`, `docs/TRUSTED_BASE.md`: Technical report & Anti-Goodhart Dual-TCB audit
+- `scripts/verify_all.py`, `comparator.json`, `formalization.yaml`: Deterministic verifier & Palomar v0.4 metadata

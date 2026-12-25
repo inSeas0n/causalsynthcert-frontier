@@ -1,0 +1,43 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "CausalSynthCert: Pure-Init Lean 4.37.0 Certification & Cross-Fitted Semiparametric Engine for Doubly Robust DiD-SC (arXiv:2503.11375)",
+  "version": "1.0.0",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "license": [
+    "https://spdx.org/licenses/MIT",
+    "https://spdx.org/licenses/CC0-1.0",
+    "https://spdx.org/licenses/CC-BY-4.0"
+  ],
+  "codeRepository": "https://github.com/inSeas0n/causalsynthcert-frontier",
+  "url": "https://jordanendres.com",
+  "programmingLanguage": [
+    "Lean 4",
+    "Python"
+  ],
+  "runtimePlatform": "Lean 4.37.0 (Pure Init) + Python 3 (stdlib only, 0 B GPU)",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0007-1081-324X",
+      "givenName": "Jordan D.",
+      "familyName": "Endres",
+      "email": "jdendres93@gmail.com",
+      "url": "https://jordanendres.com"
+    }
+  ],
+  "keywords": [
+    "difference-in-differences",
+    "synthetic control",
+    "doubly robust identification",
+    "Neyman orthogonality",
+    "multiplier bootstrap",
+    "staggered adoption",
+    "Lean 4",
+    "formal verification",
+    "ConstellationCore",
+    "Palomar"
+  ],
+  "description": "Pure-Init Lean 4 (v4.37.0, 0 Mathlib, 0 sorry) formal certification, pure-Python cross-fitted local-polynomial DiD-SC engine (Eqs. 6, 9-13), 4-class red-team suite, and strictly read-only Channel-1 audit for Sun, Xie & Zhang (arXiv:2503.11375) consuming ConstellationCore v1.5.0 (RatQ, LinAlg, WireJson; 26 refs): 122 project-owned public theorems (57 domain + 65 RatQBridge; 15 zero-axiom, 107 [propext]) + 4 private + 305 vendored canon = 431 total, 26 Challenge.lean examples / 57 axiom pins (5/5 Palomar kernels), 132/132 exact rational golden vectors verified 1:1 against fractions.Fraction (738 scalar comparisons, r = 1.0, 0.0 drift), 4/4 red-team stress classes, 14/14 lowercase neg/ rejections, read-only Channel-1 audits (?mode=ro, 0 host mutations), and 0.6316% Tier-1 Dual-TCB (41 / 6,491 project LOC; transitive CoreSpec+Types 147 LOC / 2.2647%; 10,600 full-repo LOC, 0.3868%). Independent personal research by Jordan D. Endres with AI assistance from Gemini 4 Neon (XHigh); not affiliated with, endorsed by, or sponsored by Yixiao Sun, Haitian Xie, Yuhang Zhang, UCSD, Peking University, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio."
+}

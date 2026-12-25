@@ -1,0 +1,170 @@
+{
+  "schema_version": "causalsynthcert.verify_all.v1",
+  "ok": true,
+  "strict": true,
+  "gpu_vram_mib": 0,
+  "vendor_pin": {
+    "ok": true,
+    "version": "1.5.0",
+    "sha256": "81612c0a66d0f6a78d5bf24e82d7f6deb6fae7819a8c57b4f40f1d01357256fc",
+    "bytes": 225993
+  },
+  "lean_verification": {
+    "ok": true,
+    "lake_build_ok": true,
+    "verify_axioms_rc": 0,
+    "challenge_rc": 0,
+    "verify_axioms_pins": 122,
+    "challenge_pins": 57,
+    "module_axiom_splits": {
+      "CausalSynthCert.Compositional": [
+        2,
+        4
+      ],
+      "CausalSynthCert.DoublyRobustID": [
+        3,
+        12
+      ],
+      "CausalSynthCert.GramAndSDiD": [
+        2,
+        6
+      ],
+      "CausalSynthCert.MultiplierBootstrap": [
+        2,
+        6
+      ],
+      "CausalSynthCert.NeymanAsymmetry": [
+        2,
+        10
+      ],
+      "CausalSynthCert.RCSAndStaggered": [
+        1,
+        7
+      ],
+      "CausalSynthCert.RatQBridge": [
+        3,
+        62
+      ]
+    },
+    "disallowed_axioms": []
+  },
+  "golden_vectors_parity": {
+    "ok": true,
+    "emitted_sha256": "4fe0cff4d4a74d0427372bd4c38f31a1b699a595422bf79726e356b0d1dc0586",
+    "disk_sha256": "4fe0cff4d4a74d0427372bd4c38f31a1b699a595422bf79726e356b0d1dc0586",
+    "total_vectors": 132,
+    "matched_vectors": 132,
+    "scalar_comparisons": 738,
+    "pearson_r": 1.0,
+    "max_abs_drift": 0.0
+  },
+  "negative_controls": {
+    "ok": true,
+    "total": 14,
+    "passed": 14,
+    "results": [
+      {
+        "file": "neg_01_sorry_rejected.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_02_custom_axiom_caught.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_03_cs1_broken_pt_treated.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_04_cs2_non_affine_weights.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_05_cs3_wrong_weights_sc.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_06_cs4_pt_implies_sc_false.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_07_cs4_sc_implies_pt_false.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_08_cs5_second_order_rm_zero.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_09_cs6_sc_neyman_ortho_w_false.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_10_cs7_rank_deficient_gram_pos.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_11_cs8_uniform_alpha_equals_didsc.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_12_cs9_forbidden_donor_unbiased.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_13_cs10_non_unit_varw_invariant.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_14_diag_gate_accepts_small_nloc.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      }
+    ]
+  },
+  "redteam_suite": {
+    "ok": true,
+    "classes_passed": 4,
+    "classes_total": 4
+  },
+  "channel1_audit": {
+    "ok": true,
+    "read_only": true
+  },
+  "dual_tcb": {
+    "ok": true,
+    "disk_receipt_parity_ok": true,
+    "anti_goodhart_vendor_excluded": true,
+    "tier1_spec_loc": 41,
+    "project_owned_loc": 6491,
+    "tier1_percent": 0.6316,
+    "vendored_canon_loc": 4109,
+    "full_repo_loc": 10600,
+    "self_test_passed": 6,
+    "self_test_total": 6
+  },
+  "comparator": {
+    "ok": true,
+    "comparator_hash": "55635a464cc85a040b48ae0b30f36d9707994844c6493db611a2d492bf05ae35",
+    "theorem_count": 57
+  },
+  "hygiene": {
+    "ok": true,
+    "root_lean_toolchain_absent": true,
+    "crlf_files": [],
+    "leaks": []
+  }
+}

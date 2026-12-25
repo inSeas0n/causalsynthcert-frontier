@@ -1,0 +1,125 @@
+{
+  "schema_version": "causalsynthcert.citation_audit.v1",
+  "ok": true,
+  "manuscript": "docs/REPORT.md",
+  "total_references": 9,
+  "correct_count": 9,
+  "minor_inconsistency": 0,
+  "major_inconsistency": 0,
+  "fabricated_references": 0,
+  "unresolved_count": 0,
+  "sources_used": [
+    "openalex",
+    "crossref"
+  ],
+  "references": [
+    {
+      "ref_id": "ref-1",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W4417285742",
+      "crossref_doi": "10.48550/arxiv.2503.11375",
+      "arxiv_id": "2503.11375",
+      "source_urls": [
+        "https://openalex.org/W4417285742"
+      ],
+      "discrepancies": []
+    },
+    {
+      "ref_id": "ref-2",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W1998653759",
+      "crossref_doi": "10.1111/0034-6527.00321",
+      "arxiv_id": null,
+      "source_urls": [
+        "https://openalex.org/W1998653759"
+      ],
+      "discrepancies": []
+    },
+    {
+      "ref_id": "ref-3",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W3125057276",
+      "crossref_doi": "10.1198/jasa.2009.ap08746",
+      "arxiv_id": null,
+      "source_urls": [
+        "https://openalex.org/W3125057276"
+      ],
+      "discrepancies": []
+    },
+    {
+      "ref_id": "ref-4",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W2902060816",
+      "crossref_doi": "10.1016/j.jeconom.2020.06.003",
+      "arxiv_id": "1812.01723",
+      "source_urls": [
+        "https://openalex.org/W2902060816"
+      ],
+      "discrepancies": []
+    },
+    {
+      "ref_id": "ref-5",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W3113269512",
+      "crossref_doi": "10.1016/j.jeconom.2020.12.001",
+      "arxiv_id": "1803.09015",
+      "source_urls": [
+        "https://openalex.org/W3113269512"
+      ],
+      "discrepancies": []
+    },
+    {
+      "ref_id": "ref-6",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W2952814763",
+      "crossref_doi": "10.1257/aer.20190159",
+      "arxiv_id": "1812.09970",
+      "source_urls": [
+        "https://openalex.org/W2952814763"
+      ],
+      "discrepancies": []
+    },
+    {
+      "ref_id": "ref-7",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W3123564515",
+      "crossref_doi": "10.3386/w28885",
+      "arxiv_id": null,
+      "source_urls": [
+        "https://openalex.org/W3123564515"
+      ],
+      "discrepancies": []
+    },
+    {
+      "ref_id": "ref-8",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W3123436326",
+      "crossref_doi": "10.1111/ectj.12097",
+      "arxiv_id": "1608.00060",
+      "source_urls": [
+        "https://openalex.org/W3123436326"
+      ],
+      "discrepancies": []
+    },
+    {
+      "ref_id": "ref-9",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W2982686865",
+      "crossref_doi": "10.18637/jss.v091.i08",
+      "arxiv_id": null,
+      "source_urls": [
+        "https://openalex.org/W2982686865"
+      ],
+      "discrepancies": []
+    }
+  ]
+}

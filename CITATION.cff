@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use CausalSynthCert or its Pure-Init Lean 4.37.0 proofs and cross-fitted DiD-SC engine, please cite it as below."
+type: software
+title: "CausalSynthCert: Pure-Init Lean 4.37.0 Certification & Cross-Fitted Semiparametric Engine for Doubly Robust DiD-SC (arXiv:2503.11375)"
+version: "1.0.0"
+date-released: "2026-12-25"
+license:
+  - "MIT"
+  - "CC0-1.0"
+  - "CC-BY-4.0"
+repository-code: "https://github.com/inSeas0n/causalsynthcert-frontier"
+url: "https://jordanendres.com"
+authors:
+  - family-names: "Endres"
+    given-names: "Jordan D."
+    email: "jdendres93@gmail.com"
+    orcid: "https://orcid.org/0009-0007-1081-324X"
+keywords:
+  - "difference-in-differences"
+  - "synthetic control"
+  - "doubly robust identification"
+  - "Neyman orthogonality"
+  - "multiplier bootstrap"
+  - "staggered adoption"
+  - "Lean 4"
+  - "formal verification"
+  - "ConstellationCore"
+  - "Palomar"
+abstract: >-
+  Pure-Init Lean 4 (v4.37.0, 0 Mathlib, 0 sorry, 0 native_decide) formal certification,
+  pure-Python cross-fitted local-polynomial semiparametric engine (Eqs. 6, 9-13), 4-class Monte
+  Carlo red-team suite, and strictly read-only Channel-1 causal audit for Sun, Xie, and Zhang
+  (arXiv:2503.11375), "Difference-in-Differences Meets Synthetic Control: Doubly Robust
+  Identification and Estimation". Consumes verbatim vendored ConstellationCore v1.5.0 across 3
+  pillars (RatQ, LinAlg, WireJson; 26 canon refs) to certify Laws CS-1..CS-10 across 5 pillars.
+  Proves 122 audited project-owned public theorems (57 domain + 65 RatQBridge; 15 zero-axiom [],
+  107 [propext], 0 Classical.choice, 0 Quot.sound) plus 4 private helpers and 305 vendored canon
+  theorems (431 total), 26 anonymous Challenge.lean examples with 57 #guard_msgs axiom pins
+  replayed across 5/5 independent Lean 4 kernels, 14/14 lowercase failing negative controls,
+  132/132 Lean-emitted exact rational golden vectors verified 1:1 against pure-Python
+  fractions.Fraction (738 scalar comparisons, r = 1.0, 0.0 drift), 4/4 Monte Carlo red-team stress
+  classes, strictly read-only Channel-1 Connectome causal audits (?mode=ro, 0 host mutations), and
+  an Anti-Goodhart Dual-TCB Tier-1 specification boundary of 0.6316% (41 / 6,491 project-owned LOC;
+  transitive CoreSpec+Types closure 147 / 6,491 = 2.2647%; 0.3868% across 10,600 full-repo LOC
+  including 4,109 LOC vendored canon). Independent personal
+  research by Jordan D. Endres with AI assistance from Gemini 4 Neon (XHigh); not affiliated with,
+  endorsed by, or sponsored by Yixiao Sun, Haitian Xie, Yuhang Zhang, UCSD, Peking University,
+  Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio.

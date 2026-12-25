@@ -1,0 +1,44 @@
+{
+  "title": "CausalSynthCert: Pure-Init Lean 4.37.0 Certification & Cross-Fitted Semiparametric Engine for Doubly Robust DiD-SC (arXiv:2503.11375)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-25",
+  "creators": [
+    {
+      "name": "Endres, Jordan D.",
+      "orcid": "0009-0007-1081-324X"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "description": "<p>Pure-<code>Init</code> Lean 4 (v4.37.0, 0 Mathlib, 0 <code>sorry</code>, 0 <code>native_decide</code>) formal certification, pure-Python cross-fitted local-polynomial semiparametric engine (Eqs. 6, 9–13), 4-class Monte Carlo red-team suite, and strictly read-only Channel-1 causal audit grounded in Yixiao Sun, Haitian Xie, and Yuhang Zhang (<code>arXiv:2503.11375</code>), <em>Difference-in-Differences Meets Synthetic Control: Doubly Robust Identification and Estimation</em>. Consuming verbatim vendored <code>ConstellationCore v1.5.0</code> across 3 pillars (<code>RatQ</code>, <code>LinAlg</code>, <code>WireJson</code>; 26 canon refs), <code>CausalSynthCert</code> certifies a five-pillar algebraic tower covering Laws <code>CS-1..CS-10</code> (Theorems 1–4, Corollaries 5 &amp; 9, Eqs. 4–5, 7, 10–11, Assumption BW, and the fail-closed empirical conditioning/support gate).</p><p>Across 15 positive Pure-<code>Init</code> Lean modules under <code>lean/</code> (14 project-owned + 1 verbatim vendored <code>ConstellationCoreSingle.lean</code>, 53/53 Lake jobs), the campaign establishes <strong>122</strong> audited project-owned public theorems (<strong>57</strong> domain theorems across the 5 pillars + Compositional and <strong>65</strong> <code>RatQBridge</code> algebra theorems; <strong>15</strong> zero-axiom <code>[]</code>, <strong>107</strong> <code>[propext]</code>, 0 <code>Classical.choice</code>, 0 <code>Quot.sound</code>) plus 4 private helpers and <strong>305</strong> vendored canon theorems (<strong>431</strong> total), <strong>26</strong> anonymous headline restatements with <strong>57</strong> <code>#guard_msgs</code> axiom pins in <code>lean/Challenge.lean</code> replayed across <strong>5/5</strong> independent Lean 4 kernels (<code>con-leche</code>, <code>con-ron</code>, <code>lean-kernel-challenge</code>, <code>leanchecker-paranoid</code>, <code>nanoda_bin</code>), <strong>14/14</strong> lowercase failing negative controls under <code>lean/neg/</code>, <strong>132/132</strong> Lean-emitted exact rational golden vectors verified 1:1 against pure-Python <code>fractions.Fraction</code> (738 scalar comparisons, <code>agreement_rate = 1.0</code>, <code>pearson_r = 1.0</code>, <code>max_abs_drift = 0.0</code>, <code>PASS_EXACT_PARITY</code>), <strong>4/4</strong> Monte Carlo red-team stress classes, and strictly read-only Channel-1 Connectome audits (<code>?mode=ro</code>, 0 external mutations). Anti-Goodhart Dual-TCB accounting places Tier-1 specifications at <strong>0.6316%</strong> (41 / 6,491 project-owned code LOC; transitive <code>CoreSpec.lean + Types.lean</code> import closure 147 / 6,491 = <strong>2.2647%</strong> &lt;= 5.00%; 4-strata disjoint sum 41 + 206 + 3,189 + 3,055 = 6,491 LOC, excluding 4,109 LOC vendored canon; 5-strata repo total 10,600 LOC, full-repo ratio 0.3868%, 0-LOC delta vs. <code>rc trust-audit boundary</code>).</p><p><strong>Attribution &amp; Non-Affiliation:</strong> Independent personal research by Jordan D. Endres (ORCID 0009-0007-1081-324X) with AI assistance from Gemini 4 Neon (XHigh); all Lean proofs, negative controls, exact rational oracle parity checks, red-team simulations, and 5-kernel replays were independently machine-verified. Not affiliated with, endorsed by, or sponsored by Yixiao Sun, Haitian Xie, Yuhang Zhang, UCSD, Peking University, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Code is licensed MIT, data/receipts CC0-1.0, and documentation CC-BY-4.0.</p>",
+  "keywords": [
+    "difference-in-differences",
+    "synthetic control",
+    "doubly robust identification",
+    "Neyman orthogonality",
+    "multiplier bootstrap",
+    "staggered adoption",
+    "Lean 4",
+    "formal verification",
+    "ConstellationCore",
+    "Palomar"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://jordanendres.com",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25448872",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2503.11375",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

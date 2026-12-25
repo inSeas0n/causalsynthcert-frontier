@@ -1,0 +1,460 @@
+{
+  "schema_version": "causalsynthcert.channel1_connectome_audit.v1",
+  "ok": true,
+  "read_only": true,
+  "sqlite_uri_mode": "file:<TempDir>/ev_calibration.sqlite?mode=ro",
+  "zero_host_mutation_verified": true,
+  "host_paths_scrubbed": true,
+  "gpu_vram_mib": 0,
+  "input_digests_sha256": {
+    "reflex_ab_evidence_json": "0e3a10190217c7a7eaf3161f2045433eedb62e4596e14e0d1cc6fa1afdc5a63d",
+    "ev_calibration_sqlite": "6883a8feef921a3648aeb73f699c580fa3aeea2a648091818f6cfbddd1dae6d5",
+    "ev_calibration_wal_present": true
+  },
+  "reflex_ab_did_sc_audit": {
+    "n_proposals_audited": 13,
+    "n_wave1_early_tasks": 132,
+    "n_wave2_certified_tasks": 132,
+    "n_placebo_control_tasks": 18,
+    "min_cohort_n_tasks": 18,
+    "calonico_n_loc_warning": true,
+    "placebo_gram_ill_conditioned": true,
+    "diagnostic_gate_pass": false,
+    "conditioning_disclosure": "Live placebo split has equal even/odd baseline means and zero post-change (raw_delta = 0.0), producing a rank-0 donor-difference matrix (kappa_m = null / inf); staggered Wave-2 ATT therefore reduces to the raw Wave-2 before-after difference (92/132 = 0.696970) with thin placebo support (18 < 21).",
+    "staggered_wave2_fixed_donor_cor9": {
+      "att_hat": 0.69697,
+      "boot_se": 0.039123,
+      "boot_ci_95": [
+        0.622492,
+        0.771447
+      ],
+      "kappa_m": null,
+      "ill_conditioned_flag": true,
+      "donor_groups": [
+        3,
+        4
+      ],
+      "n_obs_used": 150
+    },
+    "staggered_wave2_forbidden_donor_comparison": {
+      "att_hat": 0.69697,
+      "boot_se": 0.040873,
+      "boot_ci_95": [
+        0.619587,
+        0.774352
+      ],
+      "ill_conditioned_flag": true,
+      "forbidden_donors_included": [
+        1
+      ],
+      "kappa_m": null
+    },
+    "placebo_strata_kappa": null,
+    "cohorts": [
+      {
+        "proposal_key": "cohort_01",
+        "is_placebo": false,
+        "verdict": "UNVERIFIED_OR_STAGE0",
+        "wave_date": "2026-12-13",
+        "n_tasks": 24,
+        "calonico_n_loc_ok": true,
+        "baseline_mean": 0.333333,
+        "candidate_mean": 1.0,
+        "raw_delta": 0.666667,
+        "manski_s05_candidate": {
+          "selection_rate": 0.5,
+          "lower": 0.5,
+          "upper": 1.0,
+          "width": 0.5
+        },
+        "rosenbaum_2to1_candidate": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": null,
+          "p_lo_at_gamma_2": 1.0,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      {
+        "proposal_key": "cohort_02",
+        "is_placebo": false,
+        "verdict": "UNVERIFIED_OR_STAGE0",
+        "wave_date": "2026-12-13",
+        "n_tasks": 24,
+        "calonico_n_loc_ok": true,
+        "baseline_mean": 0.333333,
+        "candidate_mean": 1.0,
+        "raw_delta": 0.666667,
+        "manski_s05_candidate": {
+          "selection_rate": 0.5,
+          "lower": 0.5,
+          "upper": 1.0,
+          "width": 0.5
+        },
+        "rosenbaum_2to1_candidate": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": null,
+          "p_lo_at_gamma_2": 1.0,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      {
+        "proposal_key": "cohort_03",
+        "is_placebo": false,
+        "verdict": "UNVERIFIED_OR_STAGE0",
+        "wave_date": "2026-12-13",
+        "n_tasks": 26,
+        "calonico_n_loc_ok": true,
+        "baseline_mean": 0.307692,
+        "candidate_mean": 1.0,
+        "raw_delta": 0.692308,
+        "manski_s05_candidate": {
+          "selection_rate": 0.5,
+          "lower": 0.5,
+          "upper": 1.0,
+          "width": 0.5
+        },
+        "rosenbaum_2to1_candidate": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": null,
+          "p_lo_at_gamma_2": 1.0,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      {
+        "proposal_key": "cohort_04",
+        "is_placebo": false,
+        "verdict": "PROMOTION_CERTIFIED",
+        "wave_date": "2026-12-14",
+        "n_tasks": 24,
+        "calonico_n_loc_ok": true,
+        "baseline_mean": 0.333333,
+        "candidate_mean": 0.958333,
+        "raw_delta": 0.625,
+        "manski_s05_candidate": {
+          "selection_rate": 0.5,
+          "lower": 0.479167,
+          "upper": 0.979167,
+          "width": 0.5
+        },
+        "rosenbaum_2to1_candidate": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": 46.0,
+          "p_lo_at_gamma_2": 0.92,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      {
+        "proposal_key": "cohort_05",
+        "is_placebo": false,
+        "verdict": "PROMOTION_CERTIFIED",
+        "wave_date": "2026-12-14",
+        "n_tasks": 24,
+        "calonico_n_loc_ok": true,
+        "baseline_mean": 0.25,
+        "candidate_mean": 1.0,
+        "raw_delta": 0.75,
+        "manski_s05_candidate": {
+          "selection_rate": 0.5,
+          "lower": 0.5,
+          "upper": 1.0,
+          "width": 0.5
+        },
+        "rosenbaum_2to1_candidate": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": null,
+          "p_lo_at_gamma_2": 1.0,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      {
+        "proposal_key": "cohort_06",
+        "is_placebo": false,
+        "verdict": "PROMOTION_CERTIFIED",
+        "wave_date": "2026-12-14",
+        "n_tasks": 24,
+        "calonico_n_loc_ok": true,
+        "baseline_mean": 0.333333,
+        "candidate_mean": 1.0,
+        "raw_delta": 0.666667,
+        "manski_s05_candidate": {
+          "selection_rate": 0.5,
+          "lower": 0.5,
+          "upper": 1.0,
+          "width": 0.5
+        },
+        "rosenbaum_2to1_candidate": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": null,
+          "p_lo_at_gamma_2": 1.0,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      {
+        "proposal_key": "cohort_07",
+        "is_placebo": false,
+        "verdict": "PROMOTION_CERTIFIED",
+        "wave_date": "2026-12-14",
+        "n_tasks": 20,
+        "calonico_n_loc_ok": false,
+        "baseline_mean": 0.3,
+        "candidate_mean": 1.0,
+        "raw_delta": 0.7,
+        "manski_s05_candidate": {
+          "selection_rate": 0.5,
+          "lower": 0.5,
+          "upper": 1.0,
+          "width": 0.5
+        },
+        "rosenbaum_2to1_candidate": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": null,
+          "p_lo_at_gamma_2": 1.0,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      {
+        "proposal_key": "cohort_08",
+        "is_placebo": false,
+        "verdict": "PROMOTION_CERTIFIED",
+        "wave_date": "2026-12-14",
+        "n_tasks": 20,
+        "calonico_n_loc_ok": false,
+        "baseline_mean": 0.25,
+        "candidate_mean": 1.0,
+        "raw_delta": 0.75,
+        "manski_s05_candidate": {
+          "selection_rate": 0.5,
+          "lower": 0.5,
+          "upper": 1.0,
+          "width": 0.5
+        },
+        "rosenbaum_2to1_candidate": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": null,
+          "p_lo_at_gamma_2": 1.0,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      {
+        "proposal_key": "cohort_09",
+        "is_placebo": false,
+        "verdict": "UNVERIFIED_OR_STAGE0",
+        "wave_date": "unscheduled",
+        "n_tasks": 20,
+        "calonico_n_loc_ok": false,
+        "baseline_mean": 0.4,
+        "candidate_mean": 0.85,
+        "raw_delta": 0.45,
+        "manski_s05_candidate": {
+          "selection_rate": 0.5,
+          "lower": 0.425,
+          "upper": 0.925,
+          "width": 0.5
+        },
+        "rosenbaum_2to1_candidate": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": 11.333333,
+          "p_lo_at_gamma_2": 0.73913,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      {
+        "proposal_key": "cohort_10",
+        "is_placebo": false,
+        "verdict": "PROMOTION_CERTIFIED",
+        "wave_date": "2026-12-14",
+        "n_tasks": 20,
+        "calonico_n_loc_ok": false,
+        "baseline_mean": 0.3,
+        "candidate_mean": 1.0,
+        "raw_delta": 0.7,
+        "manski_s05_candidate": {
+          "selection_rate": 0.5,
+          "lower": 0.5,
+          "upper": 1.0,
+          "width": 0.5
+        },
+        "rosenbaum_2to1_candidate": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": null,
+          "p_lo_at_gamma_2": 1.0,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      {
+        "proposal_key": "cohort_11",
+        "is_placebo": true,
+        "verdict": "HELD",
+        "wave_date": "2026-12-19",
+        "n_tasks": 18,
+        "calonico_n_loc_ok": false,
+        "baseline_mean": 0.555556,
+        "candidate_mean": 0.555556,
+        "raw_delta": 0.0,
+        "manski_s05_candidate": {
+          "selection_rate": 0.5,
+          "lower": 0.277778,
+          "upper": 0.777778,
+          "width": 0.5
+        },
+        "rosenbaum_2to1_candidate": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": 2.5,
+          "p_lo_at_gamma_2": 0.384615,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      {
+        "proposal_key": "cohort_12",
+        "is_placebo": false,
+        "verdict": "UNVERIFIED_OR_STAGE0",
+        "wave_date": "2026-12-13",
+        "n_tasks": 30,
+        "calonico_n_loc_ok": true,
+        "baseline_mean": 0.4,
+        "candidate_mean": 1.0,
+        "raw_delta": 0.6,
+        "manski_s05_candidate": {
+          "selection_rate": 0.5,
+          "lower": 0.5,
+          "upper": 1.0,
+          "width": 0.5
+        },
+        "rosenbaum_2to1_candidate": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": null,
+          "p_lo_at_gamma_2": 1.0,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      {
+        "proposal_key": "cohort_13",
+        "is_placebo": false,
+        "verdict": "UNVERIFIED_OR_STAGE0",
+        "wave_date": "2026-12-13",
+        "n_tasks": 28,
+        "calonico_n_loc_ok": true,
+        "baseline_mean": 0.357143,
+        "candidate_mean": 1.0,
+        "raw_delta": 0.642857,
+        "manski_s05_candidate": {
+          "selection_rate": 0.5,
+          "lower": 0.5,
+          "upper": 1.0,
+          "width": 0.5
+        },
+        "rosenbaum_2to1_candidate": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": null,
+          "p_lo_at_gamma_2": 1.0,
+          "fragile_under_2x_confounding": false
+        }
+      }
+    ]
+  },
+  "ev_calibration_v7_audit": {
+    "total_rows": 74,
+    "domains": {
+      "frontier_discovery": {
+        "n_total": 8,
+        "n_resolved": 8,
+        "epistemic_null_v7": false,
+        "calonico_low_local_n": true,
+        "mean_predicted_p": 0.079062,
+        "realized_rate_p_obs": 0.25,
+        "mean_realized_value": 0.25,
+        "manski_partial_id_s05": {
+          "selection_rate": 0.5,
+          "lower": 0.125,
+          "upper": 0.625,
+          "width": 0.5
+        },
+        "rosenbaum_sensitivity_2to1": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": 0.666667,
+          "p_lo_at_gamma_2": 0.142857,
+          "fragile_under_2x_confounding": true
+        }
+      },
+      "harness2_plan": {
+        "n_total": 39,
+        "n_resolved": 39,
+        "epistemic_null_v7": false,
+        "calonico_low_local_n": false,
+        "mean_predicted_p": 0.675488,
+        "realized_rate_p_obs": 0.974359,
+        "mean_realized_value": 23.718974,
+        "manski_partial_id_s05": {
+          "selection_rate": 0.5,
+          "lower": 0.487179,
+          "upper": 0.987179,
+          "width": 0.5
+        },
+        "rosenbaum_sensitivity_2to1": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": 76.0,
+          "p_lo_at_gamma_2": 0.95,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      "radar": {
+        "n_total": 20,
+        "n_resolved": 20,
+        "epistemic_null_v7": false,
+        "calonico_low_local_n": true,
+        "mean_predicted_p": 0.5375,
+        "realized_rate_p_obs": 0.7,
+        "mean_realized_value": 5.75,
+        "manski_partial_id_s05": {
+          "selection_rate": 0.5,
+          "lower": 0.35,
+          "upper": 0.85,
+          "width": 0.5
+        },
+        "rosenbaum_sensitivity_2to1": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": 4.666667,
+          "p_lo_at_gamma_2": 0.538462,
+          "fragile_under_2x_confounding": false
+        }
+      },
+      "reflex_ab": {
+        "n_total": 7,
+        "n_resolved": 7,
+        "epistemic_null_v7": false,
+        "calonico_low_local_n": true,
+        "mean_predicted_p": 0.7,
+        "realized_rate_p_obs": 0.857143,
+        "mean_realized_value": 0.59881,
+        "manski_partial_id_s05": {
+          "selection_rate": 0.5,
+          "lower": 0.428571,
+          "upper": 0.928571,
+          "width": 0.5
+        },
+        "rosenbaum_sensitivity_2to1": {
+          "gain_to_loss_ratio": 2.0,
+          "gamma_star": 12.0,
+          "p_lo_at_gamma_2": 0.75,
+          "fragile_under_2x_confounding": false
+        }
+      }
+    }
+  },
+  "dual_framework_contrast": {
+    "did_sc_wave2_att_hat": 0.69697,
+    "did_sc_wave2_boot_ci_95": [
+      0.622492,
+      0.771447
+    ],
+    "v7_reflex_ab_manski_s05": {
+      "selection_rate": 0.5,
+      "lower": 0.428571,
+      "upper": 0.928571,
+      "width": 0.5
+    },
+    "v7_reflex_ab_rosenbaum_gamma_star": 12.0,
+    "v7_frontier_discovery_fragile_2x": true,
+    "diagnostic_note": "DiD-SC fixed-donor staggered ATT sharpens reflex cohort attribution into a point-identified bootstrap interval when placebo controls hold, while Decision_Spine_v7 Manski/Rosenbaum bounds flag observational domains with thin support (n_loc < 21) or low confounding tolerance (frontier_discovery Gamma* < 2.0)."
+  }
+}
