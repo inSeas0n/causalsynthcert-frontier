@@ -19,6 +19,8 @@
 [![Dual TCB](https://img.shields.io/badge/Tier--1%20Dual%20TCB-0.6316%25-C5221F)](docs/TRUSTED_BASE.md)
 [![License](https://img.shields.io/badge/License-MIT%20%7C%20CC0%20%7C%20CC--BY--4.0-465366)](LICENSE)
 
+> **Zenodo Archival DOI (`v1.0.0`):** [10.5281/zenodo.25635942](https://doi.org/10.5281/zenodo.25635942) · Concept DOI: [10.5281/zenodo.25635941](https://doi.org/10.5281/zenodo.25635941)
+
 Pure-`Init` Lean `4.37.0` (`0` Mathlib, `0 sorry`, `0 native_decide`, `0 Classical.choice`, `0 Quot.sound`) formal certification, stdlib-only cross-fitted local-polynomial engine (Eqs. 6, 9–13), 4-class Monte Carlo red-team stress suite, and strictly read-only Channel-1 causal audit for **Yixiao Sun, Haitian Xie, and Yuhang Zhang (`arXiv:2503.11375`)**, *"Difference-in-Differences Meets Synthetic Control: Doubly Robust Identification and Estimation"*. Consumes verbatim vendored `ConstellationCore v1.5.0` (`RatQ`, `LinAlg`, `WireJson`; `26` refs, `0` duplicates) and verifies `132/132` Lean-emitted exact rational golden vectors (`738` `Fraction` checks, `r = 1.0`, `0.0` drift).
 
 ## Key Verified Results (`0 B` GPU)
