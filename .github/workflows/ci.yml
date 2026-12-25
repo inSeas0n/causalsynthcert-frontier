@@ -47,7 +47,7 @@ jobs:
         run: |
           set -euo pipefail
           uv run --no-project --with ruff ruff check --no-cache python/ scripts/
-          uv run --no-project --with ty ty check python/ scripts/
+          uv run --no-project --with ty --with pytest bash -c 'ty check --extra-search-path "$(python -c "import os, pytest; print(os.path.dirname(os.path.dirname(pytest.__file__)))")" python/ scripts/'
           uv run --no-project --with pytest pytest python/tests/ -v -p no:cacheprovider
           python3 -B scripts/trust_audit.py boundary --repo . --self-test
           python3 -B scripts/verify_all.py --strict --skip-lean-build
